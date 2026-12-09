@@ -4,3 +4,4 @@ Sitemap: https://y26s4824k264.github.io/sitemap.xml
 Sitemap: https://y26s4824k264.github.io/euro-invoice-check/sitemap.xml
 Sitemap: https://y26s4824k264.github.io/excel-xray-jira/sitemap.xml
 Sitemap: https://y26s4824k264.github.io/eu-jp-calculators/sitemap.xml
+Sitemap: https://y26s4824k264.github.io/slot-radar/sitemap.xml
